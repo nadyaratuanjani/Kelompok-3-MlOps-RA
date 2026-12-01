@@ -21,6 +21,14 @@
 
 Proyek ini membangun pipeline MLOps untuk memperkirakan risiko gagal bayar pada pinjaman kredit. Setiap versi data dilacak dengan **DVC** dan setiap eksperimen dicatat di **MLflow**, sehingga hasil model dapat ditelusuri dan diulang.
 
+### ❓ Rumusan Masalah
+
+Lembaga pemberi pinjaman menghadapi risiko gagal bayar ketika peminjam tidak memenuhi kewajiban angsuran, sementara proporsi gagal bayar pada data historis hanya **8,30%**. Proyek ini membangun sistem klasifikasi gagal bayar menggunakan **XGBoost** (dibandingkan dengan *baseline* Logistic Regression dan Random Forest) dalam pipeline MLOps *end-to-end* agar proses pelatihan, validasi, *deployment* API, pemantauan *drift*, dan *retraining* model berjalan *reproducible* dan terukur.
+
+### 👤 Pengguna Model
+
+Analis kredit pada lembaga pemberi pinjaman. Model digunakan sebagai pendukung keputusan sebelum persetujuan kredit melalui *endpoint* REST API (`/predict`) yang menerima data pengajuan nasabah dan mengembalikan probabilitas gagal bayar beserta label prediksi (**0** = tidak gagal bayar, **1** = gagal bayar).
+
 ## 🗺️ Alur Pipeline
 
 ```mermaid
