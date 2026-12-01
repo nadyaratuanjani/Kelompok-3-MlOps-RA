@@ -51,17 +51,6 @@ flowchart LR
 | 📐 **Evaluasi** | PR-AUC, Precision, Recall, dan F1-Score. |
 | 🔌 **Penyajian** | REST API dengan FastAPI di dalam Docker. |
 
-## ⚙️ Teknologi
-
-| Bagian | Tools |
-| :--- | :--- |
-| Data & Modeling | ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-2E7D32) ![Optuna](https://img.shields.io/badge/Optuna-2C5BB4) |
-| Versioning | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![DVC](https://img.shields.io/badge/DVC-945DD6?logo=dvc&logoColor=white) |
-| Tracking & Registry | ![MLflow](https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white) |
-| Serving | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?logo=docker&logoColor=white) |
-| CI/CD & Testing | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-261230?logo=ruff&logoColor=white) |
-| Monitoring | ![Evidently](https://img.shields.io/badge/Evidently-ED0500) |
-
 ## 🗂️ Struktur Repositori
 
 ```text
