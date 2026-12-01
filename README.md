@@ -48,7 +48,7 @@ flowchart LR
 | 🏁 **Tujuan** | Membangun pipeline klasifikasi yang reproducible, teruji, dan dapat dipantau. |
 | 🌲 **Pendekatan** | **XGBoost** sebagai model utama, dibandingkan dengan Logistic Regression dan Random Forest. |
 | 🗃️ **Data** | Dataset Kredit Sumatera (32.400 pengajuan, 2022–2024) yang mencakup fitur: `Segmen`, `Wilayah`, `Kanal`, `Usia`, `Tanggungan`, `Lama Usaha (tahun)`, `Penghasilan Bulanan`, `Ragam Penghasilan`, `Plafon Diajukan`, `Tenor (bulan)`, `Bunga Tahunan`, `Angsuran Bulanan`, `Rata-rata Saldo 90 Hari`, `Jumlah Tunggakan 12 Bulan`. Target: `gagal_bayar`. |
-| 📐 **Evaluasi** | PR-AUC, Precision, Recall, dan F1-Score. |
+| 📐 **Evaluasi** | ROC-AUC, Precision, Recall, dan F1-Score. |
 | 🔌 **Penyajian** | REST API dengan FastAPI di dalam Docker. |
 
 ## 🗂️ Struktur Repositori
