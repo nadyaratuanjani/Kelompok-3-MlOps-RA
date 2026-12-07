@@ -140,6 +140,17 @@ def test_health_endpoint_200():
     assert res.json()["status"] == "ok"
 
 
+def test_predict_valid_payload_200():
+    res = client.post(
+        "/predict",
+        json={"usia": 32, "plafon_diajukan": 30_000_000.0, "tenor_bulan": 12},
+    )
+    assert res.status_code == 200
+    body = res.json()
+    assert 0.0 <= body["probabilitas_gagal_bayar"] <= 1.0
+    assert body["prediksi_gagal_bayar"] in (0, 1)
+
+
 def test_predict_invalid_payload_422():
     res = client.post(
         "/predict",
