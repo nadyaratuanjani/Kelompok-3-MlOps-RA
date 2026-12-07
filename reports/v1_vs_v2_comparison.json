@@ -1,0 +1,31 @@
+{
+  "model_name": "kredit-sumatera-xgb",
+  "decision": "PROMOTED_TO_CHAMPION",
+  "reasons": [
+    "Lolos ambang minimum (Recall>=0.65, F1>=0.50, ROC-AUC>=0.75) serta F1 v2 >= v1 dan Recall v2 >= v1."
+  ],
+  "eval_period": "2024-11 to 2024-12",
+  "eval_rows": 1800,
+  "v1": {
+    "version": "3",
+    "run_id": "3a41930c24e84fe0810ef4d6e78ab95b",
+    "alias": "previous",
+    "metrics": {
+      "recall": 0.6569,
+      "precision": 0.8535,
+      "f1": 0.7424,
+      "roc_auc": 0.893
+    }
+  },
+  "v2": {
+    "version": "5",
+    "run_id": "05e5742ebcaa45498c84662f32b960c9",
+    "alias": "champion",
+    "metrics": {
+      "recall": 0.7108,
+      "precision": 0.8286,
+      "f1": 0.7652,
+      "roc_auc": 0.9115
+    }
+  }
+}
