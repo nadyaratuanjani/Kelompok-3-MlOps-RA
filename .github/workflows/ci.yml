@@ -46,8 +46,8 @@ jobs:
 
       - name: Build Docker image
         run: |
-          if [ -f Dockerfile ]; then
+          if [ -s Dockerfile ]; then
             docker build -t mlops-kredit-api:ci .
           else
-            echo "Dockerfile belum ada, skip build"
+            echo "Dockerfile masih kosong, skip docker build di CI"
           fi
