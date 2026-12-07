@@ -92,6 +92,16 @@ def test_model_ranking_metric_threshold():
     auc_approx = pairs / (len(pos_scores) * len(neg_scores))
     assert auc_approx >= 0.75
 
+    preds = (probs >= 0.5).astype(int)
+    tp = int(np.sum((preds == 1) & (y_true == 1)))
+    fp = int(np.sum((preds == 1) & (y_true == 0)))
+    fn = int(np.sum((preds == 0) & (y_true == 1)))
+    recall = tp / (tp + fn) if (tp + fn) > 0 else 0.0
+    precision = tp / (tp + fp) if (tp + fp) > 0 else 0.0
+    f1 = (2 * precision * recall / (precision + recall)) if (precision + recall) > 0 else 0.0
+    assert recall >= 0.65
+    assert f1 >= 0.50
+
 
 # --- 3. API Test: /health (200) & /predict invalid payload (422) ---
 
