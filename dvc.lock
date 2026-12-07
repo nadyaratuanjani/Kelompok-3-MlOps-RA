@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  prepare_data:
+    cmd: python -m src.data.validate && python -m src.data.split
+    deps:
+    - path: data/raw/kredit_sumatera.csv
+      hash: md5
+      md5: 03926bd0c6fb9f84df93a5fa002d8276
+      size: 4364195
+    - path: src/data/split.py
+      hash: md5
+      md5: 18313055df853f4f8578171e2bc0222d
+      size: 1616
+    - path: src/data/validate.py
+      hash: md5
+      md5: 0f5cf384496147546bc68bfeaed5dda9
+      size: 2243
+    outs:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 852d34680200c6b78c7b7f6a6ca3352a
+      size: 654988
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 0d7109473438dbda2582ee41e9dd8e63
+      size: 3055080
+    - path: data/processed/val.csv
+      hash: md5
+      md5: 000d1ded053617321cb0c09d3102f50d
+      size: 654651
