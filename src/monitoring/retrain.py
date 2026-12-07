@@ -12,8 +12,8 @@ os.environ.setdefault("MLFLOW_DISABLE_AGENT_HINT", "1")
 
 import mlflow
 import mlflow.sklearn
-from mlflow.tracking import MlflowClient
 import pandas as pd
+from mlflow.tracking import MlflowClient
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from xgboost import XGBClassifier
