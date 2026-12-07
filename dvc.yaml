@@ -1,0 +1,12 @@
+
+stages:
+  prepare_data:
+    cmd: python -m src.data.validate && python -m src.data.split
+    deps:
+      - data/raw/kredit_sumatera.csv
+      - src/data/validate.py
+      - src/data/split.py
+    outs:
+      - data/processed/train.csv
+      - data/processed/val.csv
+      - data/processed/test.csv
