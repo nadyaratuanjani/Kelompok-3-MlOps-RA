@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏦 Prediksi Gagal Bayar Pinjaman Kredit
+# 🏦 Klasifikasi Gagal Bayar Pinjaman Kredit
 
 ### Data Versioning & Experiment Tracking dengan XGBoost
 
