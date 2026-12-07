@@ -1,0 +1,93 @@
+{
+  "model_uri": "models:/kredit-sumatera-xgb@champion",
+  "reference_period": "2022-01 to 2024-05",
+  "current_period": "2024-06 to 2024-12",
+  "reference_rows": 26100,
+  "current_rows": 6300,
+  "trigger_retrain": true,
+  "trigger_reasons": [
+    "PSI fitur 'kanal' = 0.2218 (>= 0.20)",
+    "F1-Score turun 0.1465 (> 0.05; 0.9022 -> 0.7556)",
+    "Recall turun 0.2262 (> 0.05; 0.8985 -> 0.6724)"
+  ],
+  "max_psi": {
+    "feature": "kanal",
+    "value": 0.2218
+  },
+  "psi_per_feature": {
+    "usia": 0.1827,
+    "tanggungan": 0.001,
+    "lama_usaha_tahun": 0.001,
+    "penghasilan_bulanan": 0.0161,
+    "ragam_penghasilan": 0.0459,
+    "plafon_diajukan": 0.007,
+    "tenor_bulan": 0.0,
+    "bunga_tahunan": 0.0012,
+    "angsuran_bulanan": 0.0044,
+    "rata_saldo_90h": 0.0048,
+    "jumlah_tunggakan_12b": 0.0053,
+    "segmen": 0.0554,
+    "wilayah": 0.0005,
+    "kanal": 0.2218,
+    "status_restrukturisasi": 0.009
+  },
+  "ks_test_numeric": {
+    "usia": {
+      "ks_stat": 0.1776,
+      "p_value": 0.0
+    },
+    "tanggungan": {
+      "ks_stat": 0.0115,
+      "p_value": 0.513835
+    },
+    "lama_usaha_tahun": {
+      "ks_stat": 0.0096,
+      "p_value": 0.754013
+    },
+    "penghasilan_bulanan": {
+      "ks_stat": 0.0581,
+      "p_value": 0.0
+    },
+    "ragam_penghasilan": {
+      "ks_stat": 0.1021,
+      "p_value": 0.0
+    },
+    "plafon_diajukan": {
+      "ks_stat": 0.0337,
+      "p_value": 1.9e-05
+    },
+    "tenor_bulan": {
+      "ks_stat": 0.0017,
+      "p_value": 1.0
+    },
+    "bunga_tahunan": {
+      "ks_stat": 0.0122,
+      "p_value": 0.437305
+    },
+    "angsuran_bulanan": {
+      "ks_stat": 0.0249,
+      "p_value": 0.003597
+    },
+    "rata_saldo_90h": {
+      "ks_stat": 0.0305,
+      "p_value": 0.0002
+    },
+    "jumlah_tunggakan_12b": {
+      "ks_stat": 0.0195,
+      "p_value": 0.041572
+    }
+  },
+  "reference_metrics": {
+    "recall": 0.8985,
+    "precision": 0.9058,
+    "f1": 0.9022,
+    "roc_auc": 0.9668
+  },
+  "current_metrics": {
+    "recall": 0.6724,
+    "precision": 0.8624,
+    "f1": 0.7556,
+    "roc_auc": 0.896
+  },
+  "report_html": "reports\\drift_performance_report.html"
+}
