@@ -85,6 +85,8 @@ def load_splits(
     if train_p.exists() and val_p.exists() and test_p.exists():
         return pd.read_csv(train_p), pd.read_csv(val_p), pd.read_csv(test_p)
 
+    if not raw_csv.exists() and Path("kredit_sumatera.csv").exists():
+        raw_csv = Path("kredit_sumatera.csv")
     df = pd.read_csv(raw_csv)
     hist = df[df["periode"] <= HISTORICAL_END_PERIODE].copy()
     train_df, temp_df = train_test_split(
@@ -271,7 +273,7 @@ def run_optuna_xgb(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Train and track Kredit Sumatera models.")
     parser.add_argument("--processed-dir", type=Path, default=Path("data/processed"))
-    parser.add_argument("--raw-csv", type=Path, default=Path("kredit_sumatera.csv"))
+    parser.add_argument("--raw-csv", type=Path, default=Path("data/raw/kredit_sumatera.csv"))
     parser.add_argument("--tracking-uri", type=str, default=os.getenv("MLFLOW_TRACKING_URI", "sqlite:///mlflow.db"))
     parser.add_argument("--n-trials", type=int, default=8)
     parser.add_argument("--output-best", type=Path, default=Path("reports/best_model_summary.joblib"))
